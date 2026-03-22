@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>Creative Design Studio | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <!-- Removed duplicate font-awesome import -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Added preload for critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;700&display=swap" as="style" crossorigin>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Creative<span>Eye</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="theme-toggle-container">
+        <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-text">Creative <span class="highlight">Eye Graphic</span> Solutions</h1>
+                <p class="subtitle">Professional graphic design solutions specializing in book design, marketing materials, and visual branding.</p>
+                <a href="#portfolio" class="btn-primary">View Our Work</a>
+            </div>
+            <div class="hero-image">
+                <div class="floating-shape shape1"></div>
+                <div class="floating-shape shape2"></div>
+                <div class="floating-shape shape3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Some of<span> My Projects</span></h2>
+            <p class="section-subtitle">A selection of my recent design work across different mediums</p>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Book Covers">Book Covers</button>
+                <button class="filter-btn" data-filter="post">Social media post</button>
+                <button class="filter-btn" data-filter="illustration">Illustration</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Portfolio items with lazy loading -->
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Mockup.png" alt="Book Cover Page" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Book Cover Design</h3>
+                            <p>Professional book cover design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Accounting Book mockup.png" alt="Book Cover Page" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Accounting Book Cover</h3>
+                            <p>Educational book cover design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Cover.jpg" alt="Book Cover Page" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Creative Book Cover</h3>
+                            <p>Modern book cover design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/SAVE_20241029_201303.jpg" alt="Book Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Book Design Layout</h3>
+                            <p>Complete book design and layout</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Book Mockup.jpg" alt="Book Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Educational Material</h3>
+                            <p>Academic book design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Physics tute mockup.jpg" alt="Physics Tutorial" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Physics Tutorial Cover</h3>
+                            <p>Science book cover design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="Book Covers">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Chemistry Tute Cover mockup .png" alt="Book Mockup" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Book Mockup Design</h3>
+                            <p>Realistic book mockup</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="post">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Mockup .png" alt="Social Media Post" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Social Media Design</h3>
+                            <p>Engaging social media post</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="post">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Mockup 1.png" alt="Package Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Package Design</h3>
+                            <p>Product packaging design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="illustration">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Monkey Drawing .png" alt="Monkey Illustration" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Animal Illustration</h3>
+                            <p>Detailed monkey drawing</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="illustration">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Anime And Wolf Drawing .png" alt="Anime Illustration" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Anime Art</h3>
+                            <p>Anime character illustration</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="#">
+                    <div class="portfolio-img">
+                        <img src="Sourses/Box Mockup.png" alt="Box Design" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3>Box Packaging</h3>
+                            <p>Creative box design</p>
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Services Section -->
+<section class="services" id="services">
+    <div class="container">
+        <h2 class="section-title">Graphic Design <span>Services</span></h2>
+        <p class="section-subtitle">Professional design solutions tailored for the graphic design industry</p>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                <h3>Book Design & Layout</h3>
+                <p>Complete book design solutions including cover design, interior layout, typography, and print-ready files for publishing.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <h3>Marketing Materials</h3>
+                <p>Social media graphics, posters, flyers, banners, and digital ads that effectively communicate your brand message.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-box"></i>
+                </div>
+                <h3>Packaging Design</h3>
+                <p>Eye-catching product packaging designs that stand out on shelves and communicate product value effectively.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Illustration & Artwork</h3>
+                <p>Custom illustrations, character designs, and digital artwork for books, marketing materials, and product design.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-edit"></i>
+                </div>
+                <h3>Brand Identity</h3>
+                <p>Logo design, brand guidelines, color palettes, and visual identity systems that represent your brand effectively.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-print"></i>
+                </div>
+                <h3>Print Design</h3>
+                <p>Business cards, brochures, stationery, and other print materials with attention to typography and production quality.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p>I'm a passionate graphic designer with over 5+ years of experience creating compelling visual solutions for clients across various industries. My approach combines strategic thinking with aesthetic excellence to deliver designs that not only look great but also achieve business objectives.</p>
+                <p>I believe in the power of design to communicate ideas, evoke emotions, and create meaningful connections between brands and their audiences.</p>
+                
+                            <div class="skills">
+                <h3>Design Specialties</h3>
+                <div class="skill-item">
+                    <span>Book Design & Layout</span>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Digital Illustration</span>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Brand Identity</span>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Print & Packaging Design</span>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 88%"></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="about-image">
+                <img src="Sourses/img1.jpg" alt="Designer Portrait" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+   <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Let's <span>Collaborate</span></h2>
+            <p class="section-subtitle">Have a project in mind? Get in touch to discuss how we can bring your vision to life.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>sonalrashmika8@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+94 77 836 3949</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Colombo, Sri Lanka</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="6fec707a-b827-494f-bcb0-4c9d882d0527">
+                    <input type="hidden" name="subject" value="New Contact Form Submission from Creative Eye">
+                    <input type="hidden" name="from_name" value="Creative Eye Portfolio">
+                    <input type="checkbox" name="botcheck" style="display: none;">
+                    
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <div class="error-message" id="nameError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" name="subject_custom" placeholder="Subject" required>
+                        <div class="error-message" id="subjectError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <div class="error-message" id="messageError"></div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" id="submitBtn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="loading-spinner" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                    
+                    <div class="form-success" id="successMessage" style="display: none;">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Thank you! Your message has been sent successfully. I'll get back to you soon.</p>
+                    </div>
+                    
+                    <div class="form-error" id="errorMessage" style="display: none;">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <p>Oops! Something went wrong. Please try again later or contact me directly via email.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Creative<span> Eye</span></div>
+                <p>Creating exceptional visual experiences through thoughtful design.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DesignStudio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Defer JavaScript loading -->
+    <script src="script.js" defer></script>
+    <script src="dark-mode.js" defer></script>
+</body>
+</html>

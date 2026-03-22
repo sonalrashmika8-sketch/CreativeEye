@@ -1,0 +1,276 @@
+/* Dark Mode Styles */
+
+/* Dark mode body */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Dark mode navigation */
+body.dark-mode .navbar {
+    background-color: rgba(18, 18, 18, 0.95);
+}
+
+body.dark-mode .navbar.scrolled {
+    background-color: rgba(18, 18, 18, 0.98);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .logo {
+    color: #e0e0e0;
+}
+
+body.dark-mode .nav-links a {
+    color: #e0e0e0;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #6c63ff;
+}
+
+/* Dark mode hero section */
+body.dark-mode .hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+body.dark-mode .hero .subtitle {
+    color: #b0b0b0;
+}
+
+/* Dark mode portfolio section */
+body.dark-mode .portfolio {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .section-subtitle {
+    color: #b0b0b0;
+}
+
+body.dark-mode .filter-btn {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+}
+
+body.dark-mode .filter-btn.active, 
+body.dark-mode .filter-btn:hover {
+    background-color: #6c63ff;
+    color: white;
+}
+
+body.dark-mode .portfolio-item {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: #2d2d2d;
+}
+
+body.dark-mode .portfolio-item:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark mode services section */
+body.dark-mode .services {
+    background-color: #1a1a1a;
+}
+
+body.dark-mode .service-card {
+    background-color: #2d2d2d;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Dark mode about section */
+body.dark-mode .about p {
+    color: #b0b0b0;
+}
+
+body.dark-mode .about-image img {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .skill-bar {
+    background-color: #2d2d2d;
+}
+
+/* Dark mode contact section */
+body.dark-mode .contact {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .contact-form input,
+body.dark-mode .contact-form textarea {
+    background-color: #2d2d2d;
+    border-color: #404040;
+    color: #e0e0e0;
+}
+
+body.dark-mode .contact-form input:focus,
+body.dark-mode .contact-form textarea:focus {
+    border-color: #6c63ff;
+}
+
+body.dark-mode .contact-item i {
+    background-color: #2d2d2d;
+}
+
+/* Dark mode footer */
+body.dark-mode .footer {
+    background-color: #0a0a0a;
+}
+
+/* Theme toggle button */
+.theme-toggle-container {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.theme-toggle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6c63ff, #8a84ff);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(108, 99, 255, 0.4);
+}
+
+.theme-toggle i {
+    position: absolute;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle .fa-moon {
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+.theme-toggle .fa-sun {
+    opacity: 0;
+    transform: rotate(90deg);
+}
+
+/* Dark mode toggle button state */
+body.dark-mode .theme-toggle .fa-moon {
+    opacity: 0;
+    transform: rotate(-90deg);
+}
+
+body.dark-mode .theme-toggle .fa-sun {
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+/* Responsive theme toggle */
+@media (max-width: 768px) {
+    .theme-toggle-container {
+        top: 90px;
+        right: 15px;
+    }
+    
+    .theme-toggle {
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+}
+/* Dark mode styles for Web3Forms contact form */
+body.dark-mode .contact-form input,
+body.dark-mode .contact-form textarea {
+    background-color: #2d2d2d;
+    border-color: #404040;
+    color: #e0e0e0;
+}
+
+body.dark-mode .contact-form input:focus,
+body.dark-mode .contact-form textarea:focus {
+    border-color: #6c63ff;
+    background-color: #3d3d3d;
+}
+
+body.dark-mode .contact-form input::placeholder,
+body.dark-mode .contact-form textarea::placeholder {
+    color: #888;
+}
+
+body.dark-mode .error-message {
+    color: #ff6b81;
+}
+
+body.dark-mode .form-success {
+    background-color: rgba(46, 213, 115, 0.15);
+    border-color: #2ed573;
+    color: #2ed573;
+}
+
+body.dark-mode .form-error {
+    background-color: rgba(255, 71, 87, 0.15);
+    border-color: #ff4757;
+    color: #ff4757;
+}
+
+body.dark-mode .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+body.dark-mode .loading-spinner {
+    color: #e0e0e0;
+}
+/* Mobile dark mode improvements */
+@media (max-width: 768px) {
+    body.dark-mode .nav-links {
+        background-color: rgba(18, 18, 18, 0.98);
+        backdrop-filter: blur(10px);
+    }
+    
+    body.dark-mode .hamburger span {
+        background-color: #e0e0e0;
+    }
+    
+    body.dark-mode .portfolio-item {
+        background-color: #2d2d2d;
+    }
+    
+    body.dark-mode .service-card {
+        background-color: #2d2d2d;
+    }
+    
+    /* Improve form visibility in dark mode on mobile */
+    body.dark-mode .contact-form input,
+    body.dark-mode .contact-form textarea {
+        background-color: #2d2d2d;
+        border-color: #404040;
+        color: #e0e0e0;
+    }
+    
+    body.dark-mode .contact-form input:focus,
+    body.dark-mode .contact-form textarea:focus {
+        border-color: #6c63ff;
+        background-color: #3d3d3d;
+    }
+}
+
+/* Fix touch interactions in dark mode */
+body.dark-mode .btn-primary,
+body.dark-mode .filter-btn,
+body.dark-mode .theme-toggle {
+    transition: all 0.3s ease;
+}
+
+body.dark-mode .btn-primary:active,
+body.dark-mode .filter-btn:active,
+body.dark-mode .theme-toggle:active {
+    transform: scale(0.95);
+}
